@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(semcode mcp --help:*)",
+      "Bash(semcode-mcp --help:*)",
+      "Bash(/home/hodgesd/.cargo/bin/semcode-mcp:*)",
+      "Bash(timeout 8 sudo ./target/release/scx_claude:*)",
+      "Bash(sudo dmesg:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

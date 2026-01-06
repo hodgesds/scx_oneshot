@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "semcode": {
+      "command": "/home/hodgesd/.cargo/bin/semcode-mcp",
+      "args": [
+        "--database", "./deps/linux",
+        "--git-repo", "./deps/linux"
+      ],
+      "env": {}
+    }
+  }
+}
